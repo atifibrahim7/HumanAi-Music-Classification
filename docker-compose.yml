@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  audio-classifier:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: audio-classifier-app
+    ports:
+      - "5002:5002"
+    volumes:
+      # Optional: Mount checkpoints if you want to update models without rebuilding
+      # - ./working_dir/checkpoints:/app/working_dir/checkpoints:ro
+      # Optional: Mount for persistent uploads (if needed)
+      - ./uploads:/tmp/uploads
+    environment:
+      - FLASK_ENV=production
+      - FLASK_HOST=0.0.0.0
+      - FLASK_PORT=5002
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5002/api/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+

@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Large data files (not needed in container)
+working_dir/preprocessed_data.npz
+working_dir/state.db
+*.db
+*.sqlite
+
+# Results visualizations (not needed for inference, but keep JSON)
+working_dir/results/*.png
+working_dir/results/*.csv
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+tmp/
+temp/
+

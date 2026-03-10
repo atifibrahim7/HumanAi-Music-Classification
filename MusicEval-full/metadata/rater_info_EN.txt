@@ -1,0 +1,15 @@
+Name|    Gender| Age| Music Background
+Rater01| Female| 34 | Music teacher with 14 years of music teaching experience
+Rater02| Female| 21 | Music major, vocal music specialty
+Rater03| Female| 22 | Music major, musicology specialty
+Rater04| Male  | 22 | Music major, musicology specialty
+Rater05| Female| 20 | Music major, musicology specialty
+Rater06| Male  | 22 | Music major, musicology specialty
+Rater08| Female| 39 | Teacher, graduated with a major in piano education, has been working as a music teacher for 18 years
+Rater09| Female| 23 | Music major, musicology specialty
+Rater10| Female| 22 | Music major, musicology specialty
+Rater11| Female| 21 | Education major, music education
+Rater12| Female| 21 | Music major, musicology specialty
+Rater13| Female| 21 | Music major, musicology specialty
+Rater14| Female| 21 | Music major, musicology specialty
+Rater15| Female| 21 | Music major, musicology specialty

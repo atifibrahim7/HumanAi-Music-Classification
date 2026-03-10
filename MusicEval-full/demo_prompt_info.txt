@@ -1,0 +1,249 @@
+id	text
+audiomos2025-track1-S001_P007.wav	Castle town music, a gentle orchestra.
+audiomos2025-track1-S001_P011.wav	Elegant and gentle tunes of string quartet   harp.
+audiomos2025-track1-S001_P019.wav	Japanese healing music of piano and shakuhachi.
+audiomos2025-track1-S001_P023.wav	Orchestra foretelling the beginning of an adventure.
+audiomos2025-track1-S017_P001.wav	This piece could be used in the soundtrack of a drama movie during a scene of serenity or mourning. There is no singer.
+audiomos2025-track1-S017_P024.wav	The drums feature a light accompaniment, the piano has small interventions here and there. The jazz organ plays in low volume somewhere in the background. The atmosphere is like a dim light in a bar late at night before closing hours when everybody has left home.
+audiomos2025-track1-S017_P027.wav	The song is slow tempo with a vocal four part harmony created by a choral section. The music is highly relaxing and pleasing.
+audiomos2025-track1-S017_P031.wav	This piece could be used in the soundtrack of a drama movie during a scene of serenity or mourning. There is no singer.
+audiomos2025-track1-S017_P033.wav	There is a string orchestra playing an ominous tune that is full of suspense. This piece could be used in the soundtrack of a horror movie, especially during the scenes where a character is walking through a dangerous zone.
+audiomos2025-track1-S017_P044.wav	The song is a very popular song cover and movie soundtrack. The song sounds very operatic with a slow tempo.
+audiomos2025-track1-S017_P045.wav	The trumpets play a blaring descant, and other trumpets play a percussive harmonic layer long with a tuba playing the lower register.
+audiomos2025-track1-S017_P062.wav	A female contralto singing a slow jazz ballad at a live performance.
+audiomos2025-track1-S017_P070.wav	Folk song with two singers harmonizing with acoustic guitars that can be used as a commercial jingle.
+audiomos2025-track1-S017_P074.wav	Modern fusion instrumental music influenced by traditional Chinese music with a wistful tone.
+audiomos2025-track1-S017_P099.wav	Standard jazz song sung in acapella.
+audiomos2025-track1-S017_P120.wav	Orchestral classicalmusic to listen to while focusing on homework.
+audiomos2025-track1-S017_P125.wav	Orchestral classicalmusic to listen to while focusing on homework.
+audiomos2025-track1-S017_P129.wav	A sad song played by asolo pianist.
+audiomos2025-track1-S017_P130.wav	A sad song played by asymphony orchestra.
+audiomos2025-track1-S017_P134.wav	A sad song played by asolo pianist.
+audiomos2025-track1-S017_P135.wav	A sad song played by asymphony orchestra.
+audiomos2025-track1-S018_P001.wav	In the hustle and bustle of the world, although I like simplicity and quietness, I still have expectations deep in my heart...the most beautiful self, the most beautiful scenery, the most beautiful encounter...Those meticulous and eager warmth will eventually light up the fresh life, Awakening the soul is the unbroken love worth cherishing in the soft heart  
+audiomos2025-track1-S018_P002.wav	This is a cheerful and rhythmic song, full of the mood of modern urban style and quiet wandering. The melody is always full of a chic, romantic, cheerful and sweet atmosphere, which makes people feel joy and pleasure.
+audiomos2025-track1-S018_P003.wav	The starry sky can measure ancient distances. Does the night also obscure the moon and the stars? Traveling through time and space, the soul is melancholy. The sound of the piano is melancholy, and the sound of the trumpet is long. Pray that loneliness will no longer be gone, and suffering will be far away. May this night be romantic and full of stars.
+audiomos2025-track1-S018_P004.wav	Walking through the streets of my hometown at dusk... I came to the familiar suburbs of the old days... The sound of owls still hangs in the forest in the distance... But I don't see your charming and shy smile  
+audiomos2025-track1-S018_P005.wav	The beauty of autumn lies in the tranquility, the blue sky and green trees, the light penetrates the branches and leaves, and the fragments change into fine golden light, shining with a touch of poetry. The soft sound of the piano, the elegant melody, I like this music, I like this shallow autumn!
+audiomos2025-track1-S018_P006.wav	There is no way to lose one's soul, the wind blows from the west, and people are thinner than yellow flowers. The ups and downs and arduous experiences are like the necessary process for young eagles to learn to fly. I heard such loneliness, such a rough life.
+audiomos2025-track1-S001_P001.wav	A fantastic piece of music with the deep sound of overlapping pianos.
+audiomos2025-track1-S001_P002.wav	A tropical country resort style BGM characterized by ukulele.
+audiomos2025-track1-S001_P004.wav	Bingo music box.
+audiomos2025-track1-S001_P006.wav	Bright and energetic guitars, synths, drums, etc.
+audiomos2025-track1-S001_P008.wav	Cute toy factory theme loop.
+audiomos2025-track1-S001_P009.wav	Dramatic EDM.
+audiomos2025-track1-S001_P012.wav	Exciting guitar rock short jingle.
+audiomos2025-track1-S001_P014.wav	Fashionable Pop Cute Electr.
+audiomos2025-track1-S001_P015.wav	Feeling pounding and mysterious synth sound.
+audiomos2025-track1-S001_P016.wav	Fun, Lively, Pets, Information, Exciting.
+audiomos2025-track1-S001_P017.wav	Futuristic drum and bass.
+audiomos2025-track1-S001_P018.wav	Gentle live acoustic guitar.
+audiomos2025-track1-S001_P020.wav	Jazz-funk-taste guitar instrument.
+audiomos2025-track1-S001_P021.wav	Light rhythm techno.
+audiomos2025-track1-S001_P022.wav	Lyrical ballad sung by saxophone.
+audiomos2025-track1-S001_P024.wav	Performance of guitar and keyboard harmonica, bright tune.
+audiomos2025-track1-S001_P025.wav	Piano ballad remembering fresh youth.
+audiomos2025-track1-S001_P026.wav	Pop OP ED with acoustic guitar and piano.
+audiomos2025-track1-S001_P028.wav	Refreshing and relaxed guitar sound.
+audiomos2025-track1-S001_P029.wav	Relaxing guitar pop BG.
+audiomos2025-track1-S001_P031.wav	The royal road! kawaii future bass.
+audiomos2025-track1-S013_P001.wav	Future Bass, EDM (Remix) 3 of 4, Remix
+audiomos2025-track1-S013_P002.wav	Heavy metal (Deluxe Edition) 1 of 2
+audiomos2025-track1-S013_P004.wav	Dubstep Remix (Deluxe Edition), 2 of 4
+audiomos2025-track1-S013_P005.wav	African Drums, Remix (High Quality) (Deluxe Edition) 3 of 4
+audiomos2025-track1-S013_P006.wav	Big Room Techno, 3 of 4
+audiomos2025-track1-S013_P007.wav	Dance Electronic Remix, 2023, 2 of 4
+audiomos2025-track1-S013_P008.wav	Electro House (Remix), 2023, 3 of 4
+audiomos2025-track1-S013_P009.wav	Heavy metal (Deluxe Edition) 1 of 2
+audiomos2025-track1-S013_P011.wav	Guitar Bass Solo Hard Rock (High Quality) 2 of 3
+audiomos2025-track1-S013_P013.wav	African Drums, Electro Remix 2023 (High Quality) (Deluxe Edition) 3 of 4 
+audiomos2025-track1-S013_P014.wav	Drum and bass, electro remix (High Quality) (Deluxe Edition) 2 of 4
+audiomos2025-track1-S013_P015.wav	Future bass, drum and bass, electro remix (High Quality) (Deluxe Edition) 2 of 4
+audiomos2025-track1-S013_P016.wav	Downtempo (Remix), High Quality, Deluxe Exition 2023, 2 of 4
+audiomos2025-track1-S013_P017.wav	Retro Synthwave (Remix), 2023, 2 of 4
+audiomos2025-track1-S013_P018.wav	Dance Electronic Remix, 2023, 2 of 4
+audiomos2025-track1-S013_P019.wav	Hardstyle, Drop, 8D, Remix, High Quality, 2 of 4
+audiomos2025-track1-S013_P020.wav	African Drums, Rythm, (Deluxe Edition), 2 of 4
+audiomos2025-track1-S013_P021.wav	Electro Swing Remix 2030 (High Quality) (Deluxe Edition) 3 of 4
+audiomos2025-track1-S013_P022.wav	EDM, Vocal, Relax, Remix, 2023, 8D Audio
+audiomos2025-track1-S013_P023.wav	Death Metal, 2012
+audiomos2025-track1-S013_P024.wav	Egyptian Darbuka, Drums, Rythm, (Deluxe Edition), 2 of 4
+audiomos2025-track1-S013_P025.wav	Dubstep Insane Drop Remix (Deluxe Edition), 2 of 4
+audiomos2025-track1-S013_P026.wav	Future Bass, EDM (Remix) 3 of 4, Remix
+audiomos2025-track1-S013_P027.wav	African Drums, Rythm, (Deluxe Edition), 2 of 4
+audiomos2025-track1-S013_P028.wav	Heavy metal (Deluxe Edition) 1 of 2
+audiomos2025-track1-S013_P030.wav	Guitar Bass Solo Hard Rock (High Quality) 2 of 3
+audiomos2025-track1-S013_P032.wav	African Drums, Electro Remix 2023 (High Quality) (Deluxe Edition) 3 of 4 
+audiomos2025-track1-S013_P033.wav	(Everything I Do), I Do It For You, Bryan Adams, The Best Of Me, canadian pop, 3 of 4
+audiomos2025-track1-S013_P034.wav	Possessed Death Metal Stones (Deluxe), 2006, 3 of 4
+audiomos2025-track1-S013_P035.wav	Pop Pop, Maroon 5, Overexposed, 2016, 3 of 4
+audiomos2025-track1-S013_P036.wav	The Heavy Death Metal War (Deluxe), 2006, 3 of 4
+audiomos2025-track1-S013_P037.wav	Heavy Death Metal (Deluxe Edition), 3 of 4
+audiomos2025-track1-S013_P038.wav	Electro House (Remix), 2023, 3 of 4
+audiomos2025-track1-S013_P039.wav	Black Metal Venom, 2006, 3 of 4
+audiomos2025-track1-S013_P041.wav	Drops, Kanine Remix, Darkzy, Drops Remixes, bass house, (Deluxe) (Remix) 3 of 4
+audiomos2025-track1-S013_P043.wav	Deja vu, Fearless, Pop, 2020, (Deluxe), 3 of 4
+audiomos2025-track1-S013_P044.wav	Pointless, Lewis Capaldi, Pointless, Pop, 2022, 3 of 4
+audiomos2025-track1-S013_P045.wav	Saved, Khalid, American Teen, Pop, 2022, 3 of 4
+audiomos2025-track1-S013_P047.wav	Forget Me, Lewis Capaldi, Forget Me, Pop Pop, 2022, 3 of 4
+audiomos2025-track1-S013_P048.wav	Drop, French 79, BPM Artist, Vol. 4, Electronica, 2016
+audiomos2025-track1-S013_P049.wav	Hardstyle, Drop, 8D, Remix, High Quality, 2 of 4
+audiomos2025-track1-S013_P050.wav	Kill For Metal, Iron Fire, To The Grave, melodic metal, 3 of 4
+audiomos2025-track1-S013_P052.wav	24K Magic, Bruno Mars, 24K Magic, dance pop, 3 of 4
+audiomos2025-track1-S013_P053.wav	Who Is It, Michael Jackson, Dangerous, Pop (Deluxe), 3 of 4
+audiomos2025-track1-S013_P054.wav	Viking Heavy Death Metal (Deluxe), 2006, 3 of 4
+audiomos2025-track1-S013_P055.wav	Payphone, Maroon 5, Overexposed, Pop, 2021, 3 of 4
+audiomos2025-track1-S013_P057.wav	Melodic Metal, Iron Dust (Deluxe), 2006, 3 of 4
+audiomos2025-track1-S013_P059.wav	Pop, Speak Now, Taylor Swift, 2014, (Deluxe), 3 of 4
+audiomos2025-track1-S013_P060.wav	Electro Swing Remix 2030 (High Quality) (Deluxe Edition) 3 of 4
+audiomos2025-track1-S013_P063.wav	EDM, Vocal, Relax, Remix, 2023, 8D Audio
+audiomos2025-track1-S013_P064.wav	Death Metal, 2012
+audiomos2025-track1-S013_P065.wav	Egyptian Darbuka, Drums, Rythm, (Deluxe Edition), 2 of 4
+audiomos2025-track1-S013_P066.wav	Dubstep Insane Drop Remix (Deluxe Edition), 2 of 4
+audiomos2025-track1-S013_P067.wav	Future Bass, EDM (Remix) 3 of 4, Remix
+audiomos2025-track1-S017_P002.wav	A darbuka plays a simple beat. A variety of middle-eastern percussion instruments are played in the background.
+audiomos2025-track1-S017_P004.wav	This is an emotional pop ballad containing a female vocal that's raspy, emotional, raw and gritty.
+audiomos2025-track1-S017_P006.wav	A female vocalist sings this upbeat Latin pop. The song has an upbeat rhythm with a dance groove. The drumming is lively, the percussion instruments add layers and density to the music, the bass line is simple and steady, the keyboard accompaniment adds a nice melody.
+audiomos2025-track1-S017_P008.wav	This is a psychedelic rock music piece. It could also be playing in the background at a hippie coffee shop.
+audiomos2025-track1-S017_P009.wav	This is a live performance of a southern rock piece. This piece could be playing in the background at a rock bar.
+audiomos2025-track1-S017_P011.wav	The dance-pop music features a male voice singing a repetitive melody. The music incites the listener to dance.
+audiomos2025-track1-S017_P012.wav	This is an electronic/downtempo house music piece.
+audiomos2025-track1-S017_P013.wav	It sounds energetic and like something you would hear in clubs.
+audiomos2025-track1-S017_P014.wav	The song is a very popular song cover and movie soundtrack. The song sounds very operatic with a slow tempo.
+audiomos2025-track1-S017_P016.wav	The music is youthful, groovy, pulsating, electrifying, buoyant, thumping, psychedelic, trance like and trippy.
+audiomos2025-track1-S017_P017.wav	There's a crunchy and funky electric guitar being used to play chords in a funky rhythm. The song is a dance-pop song with elements of funk, disco and pop rock. The bassline is groovy and upbeat and the drumming is also centred around eighth notes and a disco groove.
+audiomos2025-track1-S017_P018.wav	There is a simple tune being played on a ukulele. The atmosphere of the piece is easygoing. This piece could be used in the background of wholesome social media content.
+audiomos2025-track1-S017_P020.wav	This audio contains acoustic drums playing a groove with a lot of cymbal hits.
+audiomos2025-track1-S017_P022.wav	There's a sustained silky synth sound. The singer sounds cheerful. The song is a funky, soulful disco song.
+audiomos2025-track1-S017_P026.wav	The song is a retro pop favourite for all ages. Male children singing this cheerful vocal harmony. The song is medium tempo with a groovy bass line, guitar accompaniment and enthusiastic drumming rhythm.
+audiomos2025-track1-S017_P028.wav	This is a groovy reggae song with a good vibe for dancing. The electric guitar stabs are on the off-beats and help create a bounce to the track. The vocalist is relaxed and there is an echo effect applied to her vocal.
+audiomos2025-track1-S017_P029.wav	There is a fuzzy synth bass playing a groovy bass line with a mellow sounding keyboard playing alongside it. There is a loud electronic drum beat in the rhythmic background.
+audiomos2025-track1-S017_P030.wav	The singers sing in harmony on the chorus, where all the warm and bright instruments kick in. The song is a vibrant pop, medium tempo song with a warm tone to it. It feels like a summer song, as it has a fun and carefree vibe to it.
+audiomos2025-track1-S017_P032.wav	A darbuka plays a simple beat. A variety of middle-eastern percussion instruments are played in the background.
+audiomos2025-track1-S017_P034.wav	This is an emotional pop ballad containing a female vocal that's raspy, emotional, raw and gritty.
+audiomos2025-track1-S017_P036.wav	A female vocalist sings this upbeat Latin pop. The song has an upbeat rhythm with a dance groove. The drumming is lively, the percussion instruments add layers and density to the music, the bass line is simple and steady, the keyboard accompaniment adds a nice melody.
+audiomos2025-track1-S017_P038.wav	This is a psychedelic rock music piece. It could also be playing in the background at a hippie coffee shop.
+audiomos2025-track1-S017_P039.wav	This is a live performance of a southern rock piece. This piece could be playing in the background at a rock bar.
+audiomos2025-track1-S017_P041.wav	The dance-pop music features a male voice singing a repetitive melody. The music incites the listener to dance.
+audiomos2025-track1-S017_P042.wav	This is an electronic/downtempo house music piece.
+audiomos2025-track1-S017_P043.wav	It sounds energetic and like something you would hear in clubs.
+audiomos2025-track1-S017_P046.wav	The music is youthful, groovy, pulsating, electrifying, buoyant, thumping, psychedelic, trance like and trippy.
+audiomos2025-track1-S017_P047.wav	There's a crunchy and funky electric guitar being used to play chords in a funky rhythm. The song is a dance-pop song with elements of funk, disco and pop rock. The bassline is groovy and upbeat and the drumming is also centred around eighth notes and a disco groove.
+audiomos2025-track1-S017_P048.wav	There is a simple tune being played on a ukulele. The atmosphere of the piece is easygoing. This piece could be used in the background of wholesome social media content.
+audiomos2025-track1-S017_P050.wav	This audio contains acoustic drums playing a groove with a lot of cymbal hits.
+audiomos2025-track1-S017_P052.wav	There's a sustained silky synth sound. The singer sounds cheerful. The song is a funky, soulful disco song.
+audiomos2025-track1-S017_P053.wav	It is captivating, intense, mellifluous, engaging,and fervent. This music is an enthralling Sitar instrumental.
+audiomos2025-track1-S017_P054.wav	The drums feature a light accompaniment, the piano has small interventions here and there. The jazz organ plays in low volume somewhere in the background. The atmosphere is like a dim light in a bar late at night before closing hours when everybody has left home.
+audiomos2025-track1-S017_P056.wav	The song is a retro pop favourite for all ages. Male children singing this cheerful vocal harmony. The song is medium tempo with a groovy bass line, guitar accompaniment and enthusiastic drumming rhythm.
+audiomos2025-track1-S017_P057.wav	The song is slow tempo with a vocal four part harmony created by a choral section. The music is highly relaxing and pleasing.
+audiomos2025-track1-S017_P058.wav	This is a groovy reggae song with a good vibe for dancing. The electric guitar stabs are on the off-beats and help create a bounce to the track. The vocalist is relaxed and there is an echo effect applied to her vocal.
+audiomos2025-track1-S017_P059.wav	There is a fuzzy synth bass playing a groovy bass line with a mellow sounding keyboard playing alongside it. There is a loud electronic drum beat in the rhythmic background.
+audiomos2025-track1-S017_P060.wav	The singers sing in harmony on the chorus, where all the warm and bright instruments kick in. The song is a vibrant pop, medium tempo song with a warm tone to it. It feels like a summer song, as it has a fun and carefree vibe to it.
+audiomos2025-track1-S017_P061.wav	A fast, complicated, technical song with clear sound production value that sounds like music from a video game boss battle.
+audiomos2025-track1-S017_P063.wav	A funk song with rhythmical guitars using wah pedals, a horn section, a strong bass line and husky vocals.
+audiomos2025-track1-S017_P064.wav	A male singer with a rough voice singing the climax of a power ballad to the tune of the acoustic guitar.
+audiomos2025-track1-S017_P065.wav	A pop song featuring African drumming polyrhythm.
+audiomos2025-track1-S017_P067.wav	Bright, cheerful and groovy song featuring the piano that sounds like an opening theme for a comedy series.
+audiomos2025-track1-S017_P068.wav	Classical music with horns and trumpets that can be used as an entrance song for a ceremony.
+audiomos2025-track1-S017_P069.wav	Electronic dance music with chill vibes featuring water sounds and violin.
+audiomos2025-track1-S017_P071.wav	Grungy, but melodic and melancholy rock music with electric guitar and vocals.
+audiomos2025-track1-S017_P072.wav	Medium tempo hard rock music with a 70's vibe. The drum beat is heavy and technical, the bass line is steady while the guitar sound is hard and distorted. The vocalist has a strong, raspy voice.
+audiomos2025-track1-S017_P073.wav	Middle eastern instrumental music for meditation, with the flute taking a lead role in the arrangement.
+audiomos2025-track1-S017_P075.wav	Moody jazz music with a basic formation (drums, contra bass, piano and trumpet) with a melancholy trumpet solo.
+audiomos2025-track1-S017_P077.wav	Smooth soft R&B song with tender vocals, romantic piano and groovy, funky bass.
+audiomos2025-track1-S017_P078.wav	This is music that would be played at the climax of a movie. Dramatic, stirring orchestral music is amplifying the emotion of the scene.
+audiomos2025-track1-S017_P079.wav	A song about the beauty in Hawaii
+audiomos2025-track1-S017_P080.wav	carousel horse
+audiomos2025-track1-S017_P081.wav	happy funky pop music
+audiomos2025-track1-S017_P082.wav	Moody jazz music with a basic formation (drums, contra bass, piano and trumpet) with a melancholy trumpet solo.
+audiomos2025-track1-S017_P083.wav	A song about the beauty in Hawaii
+audiomos2025-track1-S017_P084.wav	carousel horse
+audiomos2025-track1-S017_P085.wav	happy funky pop music
+audiomos2025-track1-S017_P086.wav	Moody jazz music with a basic formation (drums, contra bass, piano and trumpet) with a melancholy trumpet solo.
+audiomos2025-track1-S017_P087.wav	A song about the beauty in Hawaii
+audiomos2025-track1-S017_P088.wav	carousel horse
+audiomos2025-track1-S017_P090.wav	Moody jazz music with a basic formation (drums, contra bass, piano and trumpet) with a melancholy trumpet solo.
+audiomos2025-track1-S017_P092.wav	carousel horse
+audiomos2025-track1-S017_P093.wav	happy funky pop music
+audiomos2025-track1-S017_P095.wav	A flute plays a salsa song.
+audiomos2025-track1-S017_P096.wav	A funky hip hop song played with Scottish bagpipe.
+audiomos2025-track1-S017_P097.wav	Acoustic guitars are playing heavy metal riffs.
+audiomos2025-track1-S017_P098.wav	Cartoon theme song sung by cats.
+audiomos2025-track1-S017_P100.wav	Song that sounds like pop dance music from the2000's, with female vocals.
+audiomos2025-track1-S017_P101.wav	Song that sounds like pop dance music from the70's, with female vocals.
+audiomos2025-track1-S017_P102.wav	Song that sounds like pop dance music from the80's, with female vocals.
+audiomos2025-track1-S017_P103.wav	Song that sounds like pop dance music from the90's, with female vocals.
+audiomos2025-track1-S017_P104.wav	Song that sounds like rock music from the2000's, with bass, drum, guitar and vocals.
+audiomos2025-track1-S017_P105.wav	Song that sounds like rock music from the70's, with bass, drum, guitar and vocals.
+audiomos2025-track1-S017_P106.wav	Song that sounds like rock music from the80's, with bass, drum, guitar and vocals.
+audiomos2025-track1-S017_P107.wav	Song that sounds like rock music from the90's, with bass, drum, guitar and vocals.
+audiomos2025-track1-S017_P108.wav	Song that sounds like pop dance music from the2000's, with female vocals.
+audiomos2025-track1-S017_P109.wav	Song that sounds like pop dance music from the70's, with female vocals.
+audiomos2025-track1-S017_P110.wav	Song that sounds like pop dance music from the80's, with female vocals.
+audiomos2025-track1-S017_P111.wav	Song that sounds like pop dance music from the90's, with female vocals.
+audiomos2025-track1-S017_P112.wav	Song that sounds like rock music from the2000's, with bass, drum, guitar and vocals.
+audiomos2025-track1-S017_P113.wav	Song that sounds like rock music from the70's, with bass, drum, guitar and vocals.
+audiomos2025-track1-S017_P114.wav	Song that sounds like rock music from the80's, with bass, drum, guitar and vocals.
+audiomos2025-track1-S017_P115.wav	Song that sounds like rock music from the90's, with bass, drum, guitar and vocals.
+audiomos2025-track1-S017_P116.wav	EDMmusic to listen to while focusing on homework.
+audiomos2025-track1-S017_P117.wav	Moody, melancholy medium-tempobluesthat is good for late-night listening.
+audiomos2025-track1-S017_P118.wav	Moody, melancholy medium-tempofusion jazzsong that is good for late-night listening.
+audiomos2025-track1-S017_P119.wav	Moody, melancholy medium-tempostandard jazzsong that is good for late-night listening.
+audiomos2025-track1-S017_P121.wav	EDMmusic to listen to while focusing on homework.
+audiomos2025-track1-S017_P122.wav	Moody, melancholy medium-tempobluesthat is good for late-night listening.
+audiomos2025-track1-S017_P123.wav	Moody, melancholy medium-tempofusion jazzsong that is good for late-night listening.
+audiomos2025-track1-S017_P124.wav	Moody, melancholy medium-tempostandard jazzsong that is good for late-night listening.
+audiomos2025-track1-S017_P126.wav	A romantic love song played by a band with a leadpiano.
+audiomos2025-track1-S017_P127.wav	A romantic love song played by a band with a leadsaxophone.
+audiomos2025-track1-S017_P128.wav	A sad song played by asolo acoustic guitarist.
+audiomos2025-track1-S017_P131.wav	A romantic love song played by a band with a leadpiano.
+audiomos2025-track1-S017_P132.wav	A romantic love song played by a band with a leadsaxophone.
+audiomos2025-track1-S017_P133.wav	A sad song played by asolo acoustic guitarist.
+audiomos2025-track1-S017_P136.wav	Funky, bright and happysong with smooth, soulful male vocals.
+audiomos2025-track1-S017_P137.wav	Romanticsong with smooth, soulful male vocals.
+audiomos2025-track1-S017_P140.wav	Funky, bright and happysong with smooth, soulful male vocals.
+audiomos2025-track1-S017_P141.wav	Romanticsong with smooth, soulful male vocals.
+audiomos2025-track1-S017_P144.wav	Fastelectronic dance music with a cool and chic vibe.
+audiomos2025-track1-S017_P145.wav	Rapidly-pacedprogressive rock instrumental video game music with electric guitars, keyboards, bass and drums
+audiomos2025-track1-S017_P146.wav	Slow-pacedprogressive rock instrumental video game music with electric guitars, keyboards, bass and drums.
+audiomos2025-track1-S017_P147.wav	Slowdance music with a cool and chic vibe.
+audiomos2025-track1-S017_P148.wav	Up-beatelectronic dance music with a cool and chic vibe.
+audiomos2025-track1-S017_P149.wav	Fastelectronic dance music with a cool and chic vibe.
+audiomos2025-track1-S017_P150.wav	Rapidly-pacedprogressive rock instrumental video game music with electric guitars, keyboards, bass and drums
+audiomos2025-track1-S017_P151.wav	Slow-pacedprogressive rock instrumental video game music with electric guitars, keyboards, bass and drums.
+audiomos2025-track1-S017_P152.wav	Slowdance music with a cool and chic vibe.
+audiomos2025-track1-S017_P153.wav	Up-beatelectronic dance music with a cool and chic vibe.
+audiomos2025-track1-S017_P154.wav	A melancholy country song withsoftfemale vocals.
+audiomos2025-track1-S017_P155.wav	A melancholy country song withstrong, powerfulvocals.
+audiomos2025-track1-S017_P158.wav	A melancholy country song withsoftfemale vocals.
+audiomos2025-track1-S017_P159.wav	A melancholy country song withstrong, powerfulvocals.
+audiomos2025-track1-S018_P009.wav	Passionate uptempo guitar
+audiomos2025-track1-S033_P001.wav	The combination of moderate speed, balanced rhythm, and major key, along with its 4/4 time signature, makes this song a prime representation of the classical style. This music would be best suited for a romantic and elegant sunset on the beach. The song structure is made up of about 15 bars. The music is influenced by Bach. The music is given its sound through piano. The use of a specific pitch range of 3 octaves creates a cohesive and unified sound throughout the musical piece. The track lasts for about 40 seconds.
+audiomos2025-track1-S033_P002.wav	The combination of moderate speed, balanced rhythm, and major key, along with its 4/4 time signature, makes this song a prime representation of the classical style. This music would be best suited for a romantic and elegant sunset on the beach. The song structure is made up of about 15 bars. The music is influenced by Bach. The music is given its sound through piano. The use of a specific pitch range of 3 octaves creates a cohesive and unified sound throughout the musical piece. The track lasts for about 40 seconds.
+audiomos2025-track1-S033_P003.wav	The combination of moderate speed, balanced rhythm, and major key, along with its 4/4 time signature, makes this song a prime representation of the classical style. This music would be best suited for a romantic and elegant sunset on the beach. The song structure is made up of about 15 bars. The music is influenced by Bach. The music is given its sound through piano. The use of a specific pitch range of 3 octaves creates a cohesive and unified sound throughout the musical piece. The track lasts for about 40 seconds.
+audiomos2025-track1-S033_P004.wav	This song has a moderate tempo and its setting would best be described as a peaceful forest with a waterfall. Major key adds a unique flavor to this music. The music should feature grand piano, drum and bass. This song is about 40 seconds long.
+audiomos2025-track1-S033_P005.wav	This song has a moderate tempo and its setting would best be described as a peaceful forest with a waterfall. Major key adds a unique flavor to this music. The music should feature grand piano, drum and bass. This song is about 40 seconds long.
+audiomos2025-track1-S033_P006.wav	This song has a moderate tempo and its setting would best be described as a peaceful forest with a waterfall. Major key adds a unique flavor to this music. The music should feature grand piano, drum and bass. This song is about 40 seconds long.
+audiomos2025-track1-S033_P007.wav	2/4 is the meter of the music and should feature grand piano. The music is composed of a dense and intricate arrangement of notes, resulting in a captivating and memorable experience with the choice of minor key. The song embodies the characteristics of classical style. 15 seconds is a relatively long time for a song, but the dynamic and diverse pitch range spanning 4 octaves makes the music an interesting and engaging listening experience.
+audiomos2025-track1-S033_P008.wav	2/4 is the meter of the music and should feature grand piano. The music is composed of a dense and intricate arrangement of notes, resulting in a captivating and memorable experience with the choice of minor key. The song embodies the characteristics of classical style. 15 seconds is a relatively long time for a song, but the dynamic and diverse pitch range spanning 4 octaves makes the music an interesting and engaging listening experience.
+audiomos2025-track1-S033_P009.wav	2/4 is the meter of the music and should feature grand piano. The music is composed of a dense and intricate arrangement of notes, resulting in a captivating and memorable experience with the choice of minor key. The song embodies the characteristics of classical style. 15 seconds is a relatively long time for a song, but the dynamic and diverse pitch range spanning 4 octaves makes the music an interesting and engaging listening experience.
+audiomos2025-track1-S033_P010.wav	The moderate tempo and conventional classical roots of this song, along with its 16 ~ 30 second running time and use of major key, creates a rich and dynamic sonic palette with a limited pitch range of 5 octaves that allows for a greater emphasis on the nuances of tone and phrasing. The music is in 3/4. The use of piano is vital to the music. The music follows in Chopin's footsteps.
+audiomos2025-track1-S033_P011.wav	The moderate tempo and conventional classical roots of this song, along with its 16 ~ 30 second running time and use of major key, creates a rich and dynamic sonic palette with a limited pitch range of 5 octaves that allows for a greater emphasis on the nuances of tone and phrasing. The music is in 3/4. The use of piano is vital to the music. The music follows in Chopin's footsteps.
+audiomos2025-track1-S033_P012.wav	The moderate tempo and conventional classical roots of this song, along with its 16 ~ 30 second running time and use of major key, creates a rich and dynamic sonic palette with a limited pitch range of 5 octaves that allows for a greater emphasis on the nuances of tone and phrasing. The music is in 3/4. The use of piano is vital to the music. The music follows in Chopin's footsteps.
+audiomos2025-track1-S033_P013.wav	The music is slow and contemplative, with a pitch range of 4 octaves adding a distinctive character and emphasizing its emotional depth. The song's length is around about 14 bars, and it is not dance-friendly due to its style. The minor key adds a unique flavor, and grand piano, bass, voice, flute and drum should be included in the music. The time signature of the music is 3/4. The song is in an intense tempo with a moderate pace of 16 ~ 30-seconds. The music is a quintessential example of religious genre.
+audiomos2025-track1-S033_P014.wav	The music is slow and contemplative, with a pitch range of 4 octaves adding a distinctive character and emphasizing its emotional depth. The song's length is around about 14 bars, and it is not dance-friendly due to its style. The minor key adds a unique flavor, and grand piano, bass, voice, flute and drum should be included in the music. The time signature of the music is 3/4. The song is in an intense tempo with a moderate pace of 16 ~ 30-seconds. The music is a quintessential example of religious genre.
+audiomos2025-track1-S033_P015.wav	The music is slow and contemplative, with a pitch range of 4 octaves adding a distinctive character and emphasizing its emotional depth. The song's length is around about 14 bars, and it is not dance-friendly due to its style. The minor key adds a unique flavor, and grand piano, bass, voice, flute and drum should be included in the music. The time signature of the music is 3/4. The song is in an intense tempo with a moderate pace of 16 ~ 30-seconds. The music is a quintessential example of religious genre.
+audiomos2025-track1-S033_P016.wav	The song's fast-paced rhythm, unique pitch range of 4 octaves, and use of grand piano create a memorable and energetic listening experience, while the 4/4 and minor give it an emotional quality that is similar to Brahms's style. This song is a true representation of the classical genre. The running time of the song is 16 ~ 30 seconds.
+audiomos2025-track1-S033_P017.wav	The song's fast-paced rhythm, unique pitch range of 4 octaves, and use of grand piano create a memorable and energetic listening experience, while the 4/4 and minor give it an emotional quality that is similar to Brahms's style. This song is a true representation of the classical genre. The running time of the song is 16 ~ 30 seconds.
+audiomos2025-track1-S033_P018.wav	The song's fast-paced rhythm, unique pitch range of 4 octaves, and use of grand piano create a memorable and energetic listening experience, while the 4/4 and minor give it an emotional quality that is similar to Brahms's style. This song is a true representation of the classical genre. The running time of the song is 16 ~ 30 seconds.
+audiomos2025-track1-S033_P019.wav	The moderate tempo and conventional classical roots of this song, along with its about 20 second running time and use of major key, creates a rich and dynamic sonic palette with a limited pitch range of 4 octaves that allows for a greater emphasis on the nuances of tone and phrasing. The concert is a true celebration of Schubert's legacy. The concert hall is packed with fans eagerly awaiting the performance. The stage is set with piano, and the beat of this song is extremely strong.
+audiomos2025-track1-S033_P020.wav	The moderate tempo and conventional classical roots of this song, along with its about 20 second running time and use of major key, creates a rich and dynamic sonic palette with a limited pitch range of 4 octaves that allows for a greater emphasis on the nuances of tone and phrasing. The concert is a true celebration of Schubert's legacy. The concert hall is packed with fans eagerly awaiting the performance. The stage is set with piano, and the beat of this song is extremely strong.
+audiomos2025-track1-S033_P021.wav	The moderate tempo and conventional classical roots of this song, along with its about 20 second running time and use of major key, creates a rich and dynamic sonic palette with a limited pitch range of 4 octaves that allows for a greater emphasis on the nuances of tone and phrasing. The concert is a true celebration of Schubert's legacy. The concert hall is packed with fans eagerly awaiting the performance. The stage is set with piano, and the beat of this song is extremely strong.
+audiomos2025-track1-S006_P001.wav	The Pop song features harmonizing vocals singing over energetic crash cymbals, groovy bass guitar, wide electric guitar melody, punchy snare and soft kick hits. There is a short drum break at the very beginning of the loop. It sounds happy, nostalgic and euphoric, as it gives off vibes of a Christmas song.
+audiomos2025-track1-S006_P003.wav	The low quality recording features a live performance of fruity male vocal singing over funky piano melody and beat played on playback that consists of punchy snare and kick hits, shimmering hi hats and smooth bass. The crowd is also singing along, harmonizing with the lead vocal. It sounds emotional and groovy, even though the recording is noisy.
+audiomos2025-track1-S006_P004.wav	This is the recording of a gear showcase jam. There is an overdriven electric guitar playing a groovy solo with the amplified reverb effect. There is a crunchy sound. The piece can be used as the jingle of an advertisement. It could also be used for lifting electric guitar samples to be used in a beat.
+audiomos2025-track1-S006_P006.wav	The low quality recording features a traditional song that consists of wide, harmonizing female vocals singing over acoustic rhythm guitar. It sounds mellow, soft and emotional.
+audiomos2025-track1-S006_P007.wav	someone is playing a high pitched melody on a steel drum. The file is of poor audio-quality.
+audiomos2025-track1-S006_P008.wav	The pop rock music features a male voice singing. An electric guitar with a distortion effect on plays plays two chords every two measures. The drums play a strong rhythm and together with a synth bass drive the pulse of the music.
+audiomos2025-track1-S006_P009.wav	The low quality recording features a live performance of loud steel pans melody over playback instrumental that consists of shimmering hi hats, open hats and “4 on the floor” kick pattern. There are some crowd talking noises in the background. It sounds exotic and energetic.
+audiomos2025-track1-S006_P010.wav	This is a pop music piece. The words are being sung by two vocals: one male and one female which lead to a duet for the chorus. There is a banjo and an electric guitar playing the melody while a simple electronic drum beat provides the rhythmic background for the song. It is a slightly melodic and emotional song. This piece could be used in the soundtrack of a romantic drama during a flashback scene.

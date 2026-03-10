@@ -1,0 +1,30 @@
+# Core Flask dependencies
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# PyTorch (CPU version - ARM64 compatible)
+# Note: PyTorch 2.0+ has native ARM64 support
+# For Mac M4, use: pip install torch torchvision torchaudio
+# For Docker/Linux ARM64, PyTorch will auto-detect architecture
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Audio processing
+librosa==0.10.1
+soundfile==0.12.1
+
+# Scientific computing
+numpy==1.24.3
+scipy==1.11.4
+
+# Machine learning utilities
+scikit-learn==1.3.2
+
+# Optional: For transformer embeddings (if needed)
+# transformers==4.35.0
+
+# Utilities
+python-dotenv==1.0.0
+
+
